@@ -1,0 +1,27 @@
+{
+  "name": "emotional-timeline",
+  "version": "1.0.0",
+  "description": "AI Voice Journal - Track Your Emotional Evolution",
+  "scripts": {
+    "dev": "PORT=3008 next dev",
+    "build": "next build",
+    "start": "PORT=3008 next start"
+  },
+  "dependencies": {
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "framer-motion": "^11.5.4",
+    "recharts": "^2.12.0",
+    "lucide-react": "^0.400.0",
+    "date-fns": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.5",
+    "typescript": "^5.6.2",
+    "tailwindcss": "^3.4.13",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20"
+  }
+}
